@@ -25,6 +25,9 @@ params:
     imageHeight: 250 # custom size
 
   socialIcons: # optional
+    - name: "cv"
+      title: "CV (PDF, in French)"
+      url: "/CV-Julien-Tourille.pdf"
     - name: "googlescholar"
       url: "https://scholar.google.com/citations?hl=en&user=99ywuNMAAAAJ"
     - name: "linkedin"
