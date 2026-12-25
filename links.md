@@ -15,3 +15,5 @@ Hugo Boulanger: https://scholar.google.com/citations?hl=en&user=ee7oQskAAAAJ
 Armelle Brun: https://scholar.google.com/citations?hl=en&user=QhjK8KoAAAAJ
 Alexandre Allauzen: https://scholar.google.com/citations?hl=en&user=B2-gXkkAAAAJ
 Cyril Grouin: https://scholar.google.com/citations?hl=en&user=lsSlLh8AAAAJ
+Céline Hudelot: https://scholar.google.com/citations?hl=en&user=gFlAh6MAAAAJ
+Shu Okabe: https://shuokabe.github.io

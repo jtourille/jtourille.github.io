@@ -35,7 +35,7 @@ Examination committee: [Philippe Muller](https://scholar.google.com/citations?hl
 
 | Period | Name | Role | Research topics |
 |---|---|---|---|
-| 2027 – 2030 | Mohamed Amine Grini | Co-supervisor (dir. Céline Hudelot, co-supervisor Shu Okabe) | Synthetic data generation for adapting language models to technical domains |
+| 2027 – 2030 | Mohamed Amine Grini | Co-supervisor (dir. [Céline Hudelot](https://scholar.google.com/citations?hl=en&user=gFlAh6MAAAAJ), co-supervisor [Shu Okabe](https://shuokabe.github.io)) | Synthetic data generation for adapting language models to technical domains |
 | 2023 – 2027 | [Eve Sauvage](https://scholar.google.com/citations?hl=en&user=Clqp3AUAAAAJ) | Co-supervisor (dir. [Cyril Grouin](https://scholar.google.com/citations?hl=en&user=lsSlLh8AAAAJ)) | Representation learning, long document processing |
 | 2022 – 2024 | [Paul Grimal](https://scholar.google.com/citations?hl=en&user=0ZcYaHMAAAAJ) | Co-supervisor (dir. [Olivier Ferret](https://scholar.google.com/citations?hl=en&user=-mCQhtIAAAAJ)) | Domain adaptation, diffusion models |
 | 2021 – 2024 | [Evan Dufraisse](https://scholar.google.com/citations?hl=en&user=YeWwlxgAAAAJ) | Co-supervisor (dir. [Armelle Brun](https://scholar.google.com/citations?hl=en&user=QhjK8KoAAAAJ)) | Sentiment analysis, representation learning |
