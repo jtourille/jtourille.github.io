@@ -26,8 +26,8 @@ params:
 
   socialIcons: # optional
     - name: "cv"
-      title: "CV (PDF, in French)"
-      url: "/CV-Julien-Tourille.pdf"
+      title: "CV (PDF)"
+      url: "/CV-Julien-Tourille-EN.pdf"
     - name: "googlescholar"
       url: "https://scholar.google.com/citations?hl=en&user=99ywuNMAAAAJ"
     - name: "linkedin"

@@ -8,7 +8,7 @@ I am a Research Engineer in Natural Language Processing at EDF R&D [^1], where m
 4. **Generative AI expertise.** I contribute to EDF's internal generative AI community through tool development, workshops, training sessions and technical support.
 5. **Research supervision.** I supervise PhD students and interns, primarily on encoder models and Retrieval-Augmented Generation (RAG), and more recently on synthetic data generation.
 
-My full CV is available as a [PDF (in French)](/CV-Julien-Tourille.pdf).
+My full CV is available as a PDF in [English](/CV-Julien-Tourille-EN.pdf) and in [French](/CV-Julien-Tourille-FR.pdf).
 
 ## Professional Experience
 
