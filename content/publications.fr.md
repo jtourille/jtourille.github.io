@@ -19,9 +19,9 @@ heading: 🎓 Publications
 
 **[26]** Evan Dufraisse, Adrian Popescu, **Julien Tourille**, Armelle Brun, Olivier Hamon. <u>Combining Objective and Subjective Perspectives for Political News Understanding</u>. 10.48550/arXiv.2408.11174, 2024.
 
-**[25]** Aboubacar Tuo, Romaric Besançon, Olivier Ferret, **Julien Tourille**. <u>Extraction des arguments d'événements à partir de peu d`exemples par méta-apprentissage</u>. Dans : *Actes de la 31ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2024.
+**[25]** Aboubacar Tuo, Romaric Besançon, Olivier Ferret, **Julien Tourille**. <u>Extraction des arguments d'événements à partir de peu d'exemples par méta-apprentissage</u>. Dans : *Actes de la 31ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2024.
 
-**[24]** Robin Armingaud, Arthur Peuvot, Romaric Besançon, Olivier Ferret, Sondes Souihi, **Julien Tourille**. <u>CEA-List@EvalLLM2024 : prompter un très grand modèle de langue ou affiner un plus petit ?</u> Dans : *Atelier sur l'évaluation des modèles génératifs (LLM) et challence d'extraction d'information few-shot (EvalLLM)*. AMIAD, 2024.
+**[24]** Robin Armingaud, Arthur Peuvot, Romaric Besançon, Olivier Ferret, Sondes Souihi, **Julien Tourille**. <u>CEA-List@EvalLLM2024 : prompter un très grand modèle de langue ou affiner un plus petit ?</u> Dans : *Atelier sur l'évaluation des modèles génératifs (LLM) et challenge d'extraction d'information few-shot (EvalLLM)*. AMIAD, 2024.
 
 **[23]** Aboubacar Tuo, Romaric Besançon, Olivier Ferret, **Julien Tourille**. <u>Few-Shot Event Argument Extraction Based on a Meta-Learning Approach</u>. Dans : *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Student Research Workshop) (NAACL-SRW)*. Association for Computational Linguistics, 2024.
 
