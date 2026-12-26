@@ -7,13 +7,13 @@ heading: 🎓 Publications
 
 **[30]** Anna Colli, Benedictus Kent Rachmat, Eve Sauvage, Delphine Battistelli, Thomas Gerald, Cyril Grouin, **Julien Tourille**, Zheng Zhang. <u>TFB at SemEval-2026 Task 4: Diagnosing Model Failures in Narrative Understanding</u>. Dans : *Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval)*. Association for Computational Linguistics, 2026.
 
-**[29]** Eve Sauvage, Cyril Grouin, **Julien Tourille**. <u>Tous les tokens sont-ils utiles pour les modèles de langues ?</u> Dans : *Actes des 33ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2026.
+**[29]** Eve Sauvage, Cyril Grouin, **Julien Tourille**. <u>Tous les tokens sont-ils utiles pour les modèles de langues ?</u> Dans : *Actes de la 33ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2026.
 
 **[28]** Iskandar Boucharenc, Eve Sauvage, Thomas Gerald, **Julien Tourille**, Sabrina Campano, Cyril Grouin, Sophie Rosset. <u>Using syntax for the semantic representation of sentences</u>. Dans : *Proceedings of the Workshop on Structured Linguistic Data and Evaluation (SLiDE)*. ELRA Language Resources Association, 2026.
 
 ## 2025
 
-**[27]** Eve Sauvage, Iskandar Boucharenc, Thomas Gerald, **Julien Tourille**, Sabrina Campano, Cyril Grouin, Sophie Rosset. <u>Plongement des constituants pour la représentation sémantique des phrases</u>. Dans : *Actes des 32ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2025.
+**[27]** Eve Sauvage, Iskandar Boucharenc, Thomas Gerald, **Julien Tourille**, Sabrina Campano, Cyril Grouin, Sophie Rosset. <u>Plongement des constituants pour la représentation sémantique des phrases</u>. Dans : *Actes de la 32ème Conférence sur le Traitement Automatique des Langues Naturelles (TALN)*. ATALA, 2025.
 
 ## 2024
 
