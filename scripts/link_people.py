@@ -1,4 +1,4 @@
-"""Turn every mention of a person listed in links.md into a Markdown link in content/about.md.
+"""Turn every mention of a person listed in links.md into a Markdown link in content/about.{fr,en}.md.
 
 Mentions that are already inside a Markdown link are left untouched, so the script
 can be run repeatedly.
@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LINKS_FILE = ROOT / "links.md"
-TARGET_FILE = ROOT / "content" / "about.md"
+TARGET_FILES = [ROOT / "content" / f"about.{lang}.md" for lang in ("fr", "en")]
 
 # Existing Markdown links: [text](url)
 EXISTING_LINK = re.compile(r"\[[^\]]*\]\([^)]*\)")
@@ -45,13 +45,14 @@ def link_people(text: str, links: dict[str, str]) -> str:
 
 def main() -> None:
     links = load_links(LINKS_FILE)
-    text = TARGET_FILE.read_text(encoding="utf-8")
-    new_text = link_people(text, links)
-    if new_text == text:
-        print("No changes: all mentions are already linked.")
-        return
-    TARGET_FILE.write_text(new_text, encoding="utf-8")
-    print(f"Updated {TARGET_FILE}")
+    for target in TARGET_FILES:
+        text = target.read_text(encoding="utf-8")
+        new_text = link_people(text, links)
+        if new_text == text:
+            print(f"No changes in {target}: all mentions are already linked.")
+            continue
+        target.write_text(new_text, encoding="utf-8")
+        print(f"Updated {target}")
 
 
 if __name__ == "__main__":

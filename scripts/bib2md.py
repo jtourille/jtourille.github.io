@@ -3,9 +3,9 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Convert references.bib (Zotero biblatex export) into content/publications.md.
+"""Convert references.bib (Zotero biblatex export) into content/publications.{fr,en}.md.
 
-Usage: uv run scripts/bib2md.py [BIB] [OUTPUT]
+Usage: uv run scripts/bib2md.py [BIB] [OUTPUT_DIR]
 
 The `note` field can carry options, e.g. `note = {conf-short={TALN}}`.
 Recognized option: `conf-short` (venue acronym shown in parentheses).
@@ -19,6 +19,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ME = "Julien Tourille"
+
+# Word introducing the venue, per site language
+IN_LABEL = {"fr": "Dans :", "en": "In:"}
 
 LATEX_REPLACEMENTS = {r"\&": "&", r"\%": "%", r"\_": "_", r"\$": "$", "~": " ", "--": "–"}
 
@@ -87,7 +90,7 @@ def format_authors(raw: str) -> str:
     return ", ".join(names)
 
 
-def format_entry(e: dict, number: int) -> str:
+def format_entry(e: dict, number: int, lang: str) -> str:
     options, free_note = parse_note(e.get("note"))
     year = e.get("date", e.get("year", ""))[:4]
     title = clean(e.get("title"))
@@ -99,9 +102,9 @@ def format_entry(e: dict, number: int) -> str:
     title = f"<u>{title}</u>" + ("" if title.endswith(("?", "!", ".")) else ".")
     publisher = clean(e.get("publisher"))
     if venue and publisher:
-        source = f"Dans : *{venue}*. {publisher}, {year}."
+        source = f"{IN_LABEL[lang]} *{venue}*. {publisher}, {year}."
     elif venue:
-        source = f"Dans : *{venue}*, {year}."
+        source = f"{IN_LABEL[lang]} *{venue}*, {year}."
     else:
         # Thesis, preprint, ...: institution or DOI instead of a venue
         where = clean(e.get("institution") or e.get("doi") or publisher)
@@ -110,12 +113,12 @@ def format_entry(e: dict, number: int) -> str:
     return f"**[{number}]** {format_authors(e.get('author', ''))}. {title} {source}"
 
 
-def render(entries: list[dict]) -> str:
+def render(entries: list[dict], lang: str) -> str:
     entries = sorted(entries, key=lambda e: e.get("date", e.get("year", "")), reverse=True)
     by_year = defaultdict(list)
     lines = ["# 🎓 Publications", ""]
     for n, e in zip(range(len(entries), 0, -1), entries):
-        by_year[e.get("date", e.get("year", ""))[:4]].append(format_entry(e, n))
+        by_year[e.get("date", e.get("year", ""))[:4]].append(format_entry(e, n, lang))
     for year, items in by_year.items():
         lines += [f"## {year}", ""]
         for item in items:
@@ -125,10 +128,12 @@ def render(entries: list[dict]) -> str:
 
 def main() -> None:
     bib = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "references.bib"
-    out = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "content" / "publications.md"
+    out_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "content"
     entries = parse_bib(bib.read_text(encoding="utf-8"))
-    out.write_text(render(entries), encoding="utf-8")
-    print(f"Wrote {len(entries)} references to {out}")
+    for lang in IN_LABEL:
+        out = out_dir / f"publications.{lang}.md"
+        out.write_text(render(entries, lang), encoding="utf-8")
+        print(f"Wrote {len(entries)} references to {out}")
 
 
 if __name__ == "__main__":

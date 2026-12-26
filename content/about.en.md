@@ -1,12 +1,12 @@
 # About
 
-I am a Research Engineer in Natural Language Processing at EDF R&D [^1], where my work covers the following areas:
+I am a Research Engineer in Artificial Intelligence (AI) at EDF R&D [^1], where my work covers the following areas:
 
-1. **Scientific monitoring.** I follow the state of the art in NLP through the literature, seminars and peer review for the main conferences of the field.
+1. **Scientific monitoring.** I follow the state of the art in Natural Language Processing (NLP) through the literature, seminars and peer review for the main conferences of the field.
 2. **Applied research and prototyping.** I design and develop proofs of concept to assess the maturity of emerging methods and their relevance to EDF's operational needs.
 3. **Technology benchmarking.** I build evaluation protocols on internal data to support EDF business units in selecting commercial or open-source solutions.
 4. **Generative AI expertise.** I contribute to EDF's internal generative AI community through tool development, workshops, training sessions and technical support.
-5. **Research supervision.** I supervise PhD students and interns, primarily on encoder models and Retrieval-Augmented Generation (RAG), and more recently on synthetic data generation.
+5. **Research program and supervision.** I develop a research program on encoder models, Retrieval-Augmented Generation (RAG) and, more recently, synthetic data generation. I supervise PhD students and interns on these topics.
 
 My full CV is available as a PDF in [English](/CV-Julien-Tourille-EN.pdf) and in [French](/CV-Julien-Tourille-FR.pdf).
 
@@ -14,8 +14,8 @@ My full CV is available as a PDF in [English](/CV-Julien-Tourille-EN.pdf) and in
 
 | Period | Position |
 |---|---|
-| Since June 2024 | **Research Engineer** — EDF R&D, SEQUOIA department, Palaiseau, France |
-| Jan. 2019 – May 2024 | **Research Engineer** — CEA LIST, SIALV laboratory, Palaiseau, France |
+| Since June 2024 | **AI Research Engineer** — EDF R&D, SEQUOIA department, Palaiseau, France |
+| Jan. 2019 – May 2024 | **NLP Research Engineer** — CEA LIST, SIALV laboratory, Palaiseau, France |
 | Sept. 2018 – Dec. 2018 | **Temporary Lecturer and Researcher (ATER)** — IUT d'Orsay, Université Paris-Saclay, France |
 
 ## Education

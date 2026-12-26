@@ -14,11 +14,13 @@
         {{- print " · "}}
     {{- end }}
 
-    <span>Last updated: {{ site.Lastmod.Format "January 2, 2006" }}</span>
+    {{- if not site.Lastmod.IsZero }}
+    <span>{{ i18n "last_updated" }} {{ site.Lastmod | time.Format ":date_long" }}</span>
     {{- print " · "}}
+    {{- end }}
 
     <span>
-        Powered by
+        {{ i18n "powered_by" }}
         <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
         <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
     </span>

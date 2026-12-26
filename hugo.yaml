@@ -1,39 +1,73 @@
 baseURL: https://jtourille.github.io/
-languageCode: en-us
+defaultContentLanguage: fr
 title: Julien Tourille
 theme: ["PaperMod"]
 enableGitInfo: true
-menu:
-  main:
-    - name: About
-      url: about
-      weight: 5
-    - name: Publications
-      url: publications
-      weight: 5
-    - name: Internships
-      url: internships
-      weight: 5
+languages:
+  fr:
+    languageCode: fr-fr
+    languageName: Français
+    weight: 1
+    menus:
+      main:
+        - name: À propos
+          url: about
+          weight: 5
+        - name: Publications
+          url: publications
+          weight: 10
+        - name: Stages
+          url: internships
+          weight: 15
+    params:
+      profileMode:
+        subtitle: "Ingénieur Chercheur en IA à EDF R&D"
+      socialIcons:
+        - name: "cv"
+          title: "CV (PDF)"
+          url: "/CV-Julien-Tourille-FR.pdf"
+        - name: "googlescholar"
+          url: "https://scholar.google.com/citations?hl=fr&user=99ywuNMAAAAJ"
+        - name: "linkedin"
+          url: "https://www.linkedin.com/in/julientourille"
+        - name: "strava"
+          url: "https://www.strava.com/athletes/11985625"
+  en:
+    languageCode: en-us
+    languageName: English
+    weight: 2
+    menus:
+      main:
+        - name: About
+          url: about
+          weight: 5
+        - name: Publications
+          url: publications
+          weight: 10
+        - name: Internships
+          url: internships
+          weight: 15
+    params:
+      profileMode:
+        subtitle: "AI Research Engineer at EDF R&D"
+      socialIcons:
+        - name: "cv"
+          title: "CV (PDF)"
+          url: "/CV-Julien-Tourille-EN.pdf"
+        - name: "googlescholar"
+          url: "https://scholar.google.com/citations?hl=en&user=99ywuNMAAAAJ"
+        - name: "linkedin"
+          url: "https://www.linkedin.com/in/julientourille"
+        - name: "strava"
+          url: "https://www.strava.com/athletes/11985625"
 params:
   profileMode:
     enabled: true
     title: "Julien Tourille" # optional default will be site title
-    subtitle: "NLP Research Engineer at EDF R&D"
     imageUrl: "id.png" # optional
     imageTitle: "Julien Tourille" # optional
     imageWidth: 250 # custom size
     imageHeight: 250 # custom size
-
-  socialIcons: # optional
-    - name: "cv"
-      title: "CV (PDF)"
-      url: "/CV-Julien-Tourille-EN.pdf"
-    - name: "googlescholar"
-      url: "https://scholar.google.com/citations?hl=en&user=99ywuNMAAAAJ"
-    - name: "linkedin"
-      url: "https://www.linkedin.com/in/julientourille"
-    - name: "strava"
-      url: "https://www.strava.com/athletes/11985625"
 
 caches:
   images:

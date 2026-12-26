@@ -1,0 +1,5 @@
+- id: last_updated
+  translation: "Last updated:"
+
+- id: powered_by
+  translation: "Powered by"
