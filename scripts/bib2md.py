@@ -116,7 +116,7 @@ def format_entry(e: dict, number: int, lang: str) -> str:
 def render(entries: list[dict], lang: str) -> str:
     entries = sorted(entries, key=lambda e: e.get("date", e.get("year", "")), reverse=True)
     by_year = defaultdict(list)
-    lines = ["# 🎓 Publications", ""]
+    lines = ["---", "title: Publications", "heading: 🎓 Publications", "---", ""]
     for n, e in zip(range(len(entries), 0, -1), entries):
         by_year[e.get("date", e.get("year", ""))[:4]].append(format_entry(e, n, lang))
     for year, items in by_year.items():

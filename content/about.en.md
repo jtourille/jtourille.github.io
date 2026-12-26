@@ -1,4 +1,6 @@
-# About
+---
+title: About
+---
 
 I am a Research Engineer in Artificial Intelligence (AI) at EDF R&D [^1], where my work covers the following areas:
 

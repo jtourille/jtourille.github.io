@@ -1,4 +1,7 @@
-# 🎓 Publications
+---
+title: Publications
+heading: 🎓 Publications
+---
 
 ## 2026
 

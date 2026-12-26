@@ -1,4 +1,6 @@
-# À propos
+---
+title: À propos
+---
 
 Je suis Ingénieur Chercheur en intelligence artificielle (IA) à EDF R&D [^1], où mes travaux couvrent les domaines suivants :
 
